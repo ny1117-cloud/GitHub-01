@@ -1115,6 +1115,19 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
 .blog-band h2 strong { font-weight: 500; background: linear-gradient(100deg, var(--graphite) 0%, var(--pink-deep) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .blog-band p { font-size: 1.0625rem; line-height: 1.8; color: var(--ink-2); margin-bottom: 1.75rem; max-width: 36ch; }
 @media (max-width: 1024px) { .blog-inner { grid-template-columns: 1fr; gap: 2rem; } }
+/* ---------- photos ---------- */
+.card > .c-photo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 0; }
+.card::before { z-index: 1; background: linear-gradient(180deg, rgba(28,29,33,0.32) 0%, rgba(28,29,33,0) 24%), linear-gradient(180deg, rgba(247,244,244,0) 30%, rgba(247,244,244,0.9) 60%, #F7F4F4 100%); }
+.card:nth-child(5)::before { background: linear-gradient(180deg, rgba(28,29,33,0) 30%, rgba(28,29,33,0.88) 60%, #1C1D21 100%); }
+.card > *:not(.c-photo) { z-index: 2; }
+.card .c-no { color: #fff; text-shadow: 0 2px 14px rgba(28,29,33,0.35); }
+.p-photo { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 1.25rem; margin-bottom: 1.75rem; }
+.phil .p-no { margin-bottom: 1rem; }
+.blog-inner { grid-template-columns: 1fr 1fr 1.1fr; align-items: center; }
+.blog-photo img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 1.5rem; }
+.visit-photo { margin: 0 0 3.5rem; }
+.visit-photo img { display: block; width: 100%; aspect-ratio: 21 / 9; object-fit: cover; border-radius: 1.75rem; }
+@media (max-width: 1024px) { .blog-inner { grid-template-columns: 1fr; } .visit-photo img { aspect-ratio: 16 / 9; } }
 </style>
 </head>
 <body>
@@ -1219,6 +1232,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
   <div class="rail-wrap reveal">
     <div class="rail" id="rail">
       <a class="card" href="#services" draggable="false">
+        <img class="c-photo" src="/img/svc-1.jpg" alt="" loading="lazy" draggable="false" />
         <div class="c-no">01</div>
         <div>
           <div class="c-name">Dermatology</div>
@@ -1228,6 +1242,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
         </div>
       </a>
       <a class="card" href="#services" draggable="false">
+        <img class="c-photo" src="/img/svc-2.jpg" alt="" loading="lazy" draggable="false" />
         <div class="c-no">02</div>
         <div>
           <div class="c-name">Silhouette</div>
@@ -1237,6 +1252,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
         </div>
       </a>
       <a class="card" href="#services" draggable="false">
+        <img class="c-photo" src="/img/svc-3.jpg" alt="" loading="lazy" draggable="false" />
         <div class="c-no">03</div>
         <div>
           <div class="c-name">Private Care</div>
@@ -1246,6 +1262,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
         </div>
       </a>
       <a class="card" href="#services" draggable="false">
+        <img class="c-photo" src="/img/svc-4.jpg" alt="" loading="lazy" draggable="false" />
         <div class="c-no">04</div>
         <div>
           <div class="c-name">Éclat Tone</div>
@@ -1255,6 +1272,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
         </div>
       </a>
       <a class="card" href="#services" draggable="false">
+        <img class="c-photo" src="/img/svc-5.jpg" alt="" loading="lazy" draggable="false" />
         <div class="c-no">05</div>
         <div>
           <div class="c-name">Anti-aging</div>
@@ -1282,18 +1300,21 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
     </svg>
     <div class="phil-grid">
       <div class="phil reveal">
+        <img class="p-photo" src="/img/phil-1.jpg" alt="" loading="lazy" />
         <div class="p-no">01</div>
         <h3>1:1 オーダーメイド相談</h3>
         <div class="p-en">Personal consultation</div>
         <p>画一的な診療ではなく、一人ひとりの肌の特徴やお悩みに深く耳を傾ける、丁寧なカウンセリングを行います。</p>
       </div>
       <div class="phil reveal">
+        <img class="p-photo" src="/img/phil-2.jpg" alt="" loading="lazy" />
         <div class="p-no">02</div>
         <h3>プレミアムソリューション</h3>
         <div class="p-en">Premium solution</div>
         <p>最新の機器と厳選した正規品の薬剤のみを使用し、安全で効果的な最良の結果をお約束します。</p>
       </div>
       <div class="phil reveal">
+        <img class="p-photo" src="/img/phil-3.jpg" alt="" loading="lazy" />
         <div class="p-no">03</div>
         <h3>自然な美しさ</h3>
         <div class="p-en">Natural grace</div>
@@ -1344,6 +1365,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
       <p>診療のご案内や医院からのお知らせを、NAVERブログで発信しています（韓国語）。</p>
       <a href="https://blog.naver.com/nespresso" target="_blank" rel="noopener" class="btn btn-solid">ブログを見る <span class="arr">→</span></a>
     </div>
+    <div class="reveal blog-photo"><img src="/img/blog.jpg" alt="" loading="lazy" /></div>
   </div>
 </section>
 
@@ -1359,6 +1381,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
     <svg class="wave-line reveal-line" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true">
       <path pathLength="1" d="M0 20 C 100 40, 200 0, 300 20 S 500 40, 600 20 S 800 0, 900 20 S 1100 40, 1200 20" />
     </svg>
+    <figure class="visit-photo reveal"><img src="/img/lobby.jpg" alt="" loading="lazy" /></figure>
     <div class="visit-grid">
       <div class="reveal">
         <span class="label">診療時間</span>
