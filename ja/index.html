@@ -1107,6 +1107,14 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
 .plate-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
 .plate .ring { border-color: rgba(255,255,255,0.7); }
 .plate .pl-mark .m1, .plate .pl-mark .m2 { color: var(--graphite); }
+/* blog band */
+.blog-band { padding: 6rem 0; background: var(--bg-2); }
+.blog-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: end; }
+.blog-band .label { display: block; margin-bottom: 1.25rem; }
+.blog-band h2 { font-weight: 300; font-size: clamp(2rem, 4.2vw, 3.5rem); line-height: 1.1; letter-spacing: -0.02em; color: var(--graphite); }
+.blog-band h2 strong { font-weight: 500; background: linear-gradient(100deg, var(--graphite) 0%, var(--pink-deep) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.blog-band p { font-size: 1.0625rem; line-height: 1.8; color: var(--ink-2); margin-bottom: 1.75rem; max-width: 36ch; }
+@media (max-width: 1024px) { .blog-inner { grid-template-columns: 1fr; gap: 2rem; } }
 </style>
 </head>
 <body>
@@ -1125,7 +1133,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
       <a href="#philosophy">Philosophy</a>
       <a href="#about">About</a>
       <a href="#visit">Visit</a>
-      <a href="https://blog.naver.com/nespresso" target="_blank" rel="noopener">Blog</a>
+      <a href="#blog">Blog</a>
       <span class="lang" aria-label="Language"><a href="/" hreflang="ko" lang="ko">KO</a><a href="/en/" hreflang="en" lang="en">EN</a><a href="/ja/" hreflang="ja" lang="ja" aria-current="page">JA</a></span>
       <a href="https://booking.naver.com/" target="_blank" rel="noopener" class="nav-cta">予約する</a>
     </div>
@@ -1194,15 +1202,6 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
       </ul>
       <a href="https://booking.naver.com/" target="_blank" rel="noopener" class="btn btn-solid">日本語で相談・予約する <span class="arr">→</span></a>
     </div>
-  </div>
-</section>
-
-<section class="statement" id="statement">
-  <div class="orb-3" aria-hidden="true"></div>
-  <div class="wrap">
-    <span class="label">Our belief</span>
-    <h2 class="scrub" id="scrub">隠さない。<br/><b>取り戻す。</b></h2>
-    <p class="en reveal">We don't cover. We restore — the skin you were born with.</p>
   </div>
 </section>
 
@@ -1334,6 +1333,20 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
   </div>
 </section>
 
+<!-- BLOG -->
+<section class="blog-band" id="blog">
+  <div class="wrap blog-inner">
+    <div class="reveal">
+      <span class="label">Blog</span>
+      <h2>ロリフト医院<br/><strong>公式ブログ</strong></h2>
+    </div>
+    <div class="reveal">
+      <p>診療のご案内や医院からのお知らせを、NAVERブログで発信しています（韓国語）。</p>
+      <a href="https://blog.naver.com/nespresso" target="_blank" rel="noopener" class="btn btn-solid">ブログを見る <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
 <!-- VISIT -->
 <section class="section visit" id="visit">
   <div class="wrap">
@@ -1352,19 +1365,20 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
         <div class="hours-row"><span class="d">月 · 火 · 木 · 金</span><span class="t">10:00 — 19:00</span></div>
         <div class="hours-row hi"><span class="d">水曜日 · 夜間診療</span><span class="t">10:00 — 20:00</span></div>
         <div class="hours-row"><span class="d">昼休み</span><span class="t">13:00 — 14:00</span></div>
-        <div class="hours-row off"><span class="d">土 · 日 · 祝日</span><span class="t">休診</span></div>
+        <div class="hours-row hi"><span class="d">土曜日 午前</span><span class="t">予約制診療</span></div>
+        <div class="hours-row off"><span class="d">日 · 祝日</span><span class="t">休診</span></div>
       </div>
       <div class="reveal">
         <span class="label">アクセス</span>
         <div class="addr">
-          京畿道 果川市 ピンク路 123
-          <small>ロリフトビル 3階 · 無料駐車場あり</small>
+          京畿道 果川市 KT果川スマートタワー
           <small>Gwacheon-si, Gyeonggi-do</small>
         </div>
         <a href="tel:02-1234-5678" class="phone">02. 1234. 5678</a>
         <div class="visit-cta">
           <a href="https://booking.naver.com/" target="_blank" rel="noopener" class="btn btn-solid">NAVERで予約 <span class="arr">→</span></a>
           <a href="https://blog.naver.com/nespresso" target="_blank" rel="noopener" class="btn btn-line">公式ブログ <span class="arr">→</span></a>
+          <a href="https://map.naver.com/p/search/KT%EA%B3%BC%EC%B2%9C%EC%8A%A4%EB%A7%88%ED%8A%B8%ED%83%80%EC%9B%8C" target="_blank" rel="noopener" class="btn btn-line">地図を見る <span class="arr">→</span></a>
         </div>
       </div>
     </div>
@@ -1415,6 +1429,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
   var scrubEl = document.getElementById("scrub");
   var chars = [];
   (function split(el) {
+    if (!el) return;
     var walker = document.createTreeWalker(el, NodeFilter.SHOW_TEXT);
     var nodes = [];
     while (walker.nextNode()) nodes.push(walker.currentNode);
@@ -1499,10 +1514,12 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
       }
 
       // statement: light characters progressively
+      if (statement) {
       var r = statement.getBoundingClientRect();
       var sp = clamp((vh * 0.8 - r.top) / (r.height * 0.75), 0, 1);
       var lit = Math.floor(sp * (chars.length + 1));
       for (var i = 0; i < chars.length; i++) chars[i].classList.toggle("on", i < lit);
+      }
 
       // water level rises as the about plate passes through view
       var wr = water.parentElement.getBoundingClientRect();
