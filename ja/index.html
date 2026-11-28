@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>L'EAU LIFT Clinique · ロリフト医院 果川</title>
-<meta name="description" content="ロリフト医院（韓国・果川）。肌、ボディ、エイジングケア。本来の美しさを取り戻すプレミアムクリニック。" />
+<meta name="description" content="ロリフト医院（韓国・果川）。院長が日本語で直接カウンセリング。肌、ボディ、エイジングケアのプレミアムクリニック。" />
 
 <link rel="alternate" hreflang="ko" href="https://soheeclinic.com/" />
 <link rel="alternate" hreflang="en" href="https://soheeclinic.com/en/" />
@@ -1052,6 +1052,61 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
 .lang a:hover { color: var(--graphite); }
 .lang a[aria-current="page"] { background: var(--graphite); color: #fff; }
 @media (max-width: 640px) { .nav-links { gap: 0.75rem; } .brand .b-kor { display: none; } }
+/* Japanese-speaking director */
+.jp-badge {
+  display: inline-flex; align-items: center; gap: 0.875rem;
+  padding: 0.5rem 1.125rem 0.5rem 0.5rem; margin-bottom: 1.75rem;
+  border-radius: 999px;
+  background: rgba(255,255,255,0.7);
+  border: 1px solid rgba(183,120,125,0.35);
+  box-shadow: 0 10px 30px -18px rgba(158,95,102,0.6);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+.jp-mark {
+  display: inline-grid; place-items: center;
+  min-width: 3.25rem; height: 2.25rem; padding: 0 0.75rem;
+  border-radius: 999px;
+  background: linear-gradient(120deg, var(--pink-deep), var(--pink));
+  color: #fff; font-weight: 600; font-size: 0.8125rem; letter-spacing: 0.04em;
+}
+.jp-text { display: flex; flex-direction: column; line-height: 1.35; }
+.jp-text b { font-family: "Noto Sans JP", sans-serif; font-weight: 600; font-size: 0.9375rem; color: var(--graphite); }
+.jp-text span { font-family: "Noto Sans JP", sans-serif; font-size: 0.75rem; color: var(--ink-2); }
+
+.jp-band {
+  padding: 7rem 0;
+  background: linear-gradient(120deg, #F3E2E2 0%, #EEE9EB 55%, #E4E5E9 100%);
+  border-top: 1px solid rgba(28,29,33,0.06);
+}
+.jp-band-inner { display: grid; grid-template-columns: 1fr 1fr; gap: 5rem; align-items: center; }
+.jp-band .label { display: block; margin-bottom: 1.25rem; }
+.jp-band h2 {
+  font-family: "Noto Sans JP", sans-serif; font-weight: 300;
+  font-size: clamp(2.25rem, 4.6vw, 4rem); line-height: 1.2; letter-spacing: -0.02em;
+  color: var(--graphite);
+}
+.jp-band h2 strong {
+  font-weight: 600;
+  background: linear-gradient(100deg, var(--graphite) 0%, var(--pink-deep) 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.jp-band-body p {
+  font-family: "Noto Sans JP", sans-serif; font-weight: 400; font-size: 1.0625rem; line-height: 1.9;
+  color: var(--ink-2); margin-bottom: 1.75rem; line-break: strict;
+}
+.jp-points { list-style: none; margin-bottom: 2.25rem; }
+.jp-points li {
+  display: flex; align-items: baseline; gap: 1rem;
+  padding: 0.875rem 0; border-bottom: 1px solid rgba(28,29,33,0.08);
+  font-family: "Noto Sans JP", sans-serif; font-size: 1rem; color: var(--graphite);
+}
+.jp-points li span { font-family: "JetBrains Mono", ui-monospace, monospace; font-size: 0.75rem; color: var(--pink-deep); }
+@media (max-width: 1024px) { .jp-band-inner { grid-template-columns: 1fr; gap: 2.5rem; } }
+@media (max-width: 640px) { .jp-band { padding: 5rem 0; } .jp-text span { display: none; } }
+/* About photo */
+.plate-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
+.plate .ring { border-color: rgba(255,255,255,0.7); }
+.plate .pl-mark .m1, .plate .pl-mark .m2 { color: var(--graphite); }
 </style>
 </head>
 <body>
@@ -1086,6 +1141,10 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
   </div>
   <div class="wrap hero-grid">
     <div class="hero-inner" id="heroInner">
+      <div class="jp-badge reveal">
+        <span class="jp-mark" aria-hidden="true">日本語</span>
+        <span class="jp-text"><b>院長が日本語で対応します</b><span>カウンセリングから施術後のケアまで、直接ご相談いただけます</span></span>
+      </div>
       <div class="hero-eyebrow reveal">
         <span class="dot"></span>
         <span class="label">Premium Aesthetic · Dermatology · Gwacheon</span>
@@ -1112,7 +1171,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
     <figure class="hero-photo reveal" id="heroPhoto">
       <div class="ph-art" aria-hidden="true"><span class="sun"></span><span class="petal p1"></span><span class="petal p2"></span><span class="petal p3"></span><span class="mist"></span></div>
       <img src="/hero.jpg" alt="やわらかな自然光が差し込むロリフト医院の空間" onerror="this.remove()" />
-      <figcaption class="ph-chip"><span class="dot"></span>Natural · Calm · Private</figcaption>
+      <figcaption class="ph-chip"><span class="dot"></span>日本語対応 · Natural · Private</figcaption>
     </figure>
   </div>
   <div class="scroll-cue" aria-hidden="true"></div>
@@ -1120,6 +1179,24 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
 </section>
 
 <!-- STATEMENT -->
+<section class="jp-band" id="japanese">
+  <div class="wrap jp-band-inner">
+    <div class="reveal">
+      <span class="label">Japanese-speaking director</span>
+      <h2>院長は、<br/><strong>日本語を話します。</strong></h2>
+    </div>
+    <div class="jp-band-body reveal">
+      <p>カウンセリング、施術のご説明、施術後のケアまで、院長が日本語で直接お話しします。言葉の不安なく、気になることを何でもご相談ください。</p>
+      <ul class="jp-points">
+        <li><span>01</span>日本語での事前相談</li>
+        <li><span>02</span>院長による日本語カウンセリング</li>
+        <li><span>03</span>施術後のケアも日本語でご案内</li>
+      </ul>
+      <a href="https://booking.naver.com/" target="_blank" rel="noopener" class="btn btn-solid">日本語で相談・予約する <span class="arr">→</span></a>
+    </div>
+  </div>
+</section>
+
 <section class="statement" id="statement">
   <div class="orb-3" aria-hidden="true"></div>
   <div class="wrap">
@@ -1231,6 +1308,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
 <section class="section about" id="about">
   <div class="wrap">
     <div class="plate reveal" aria-hidden="true">
+      <img class="plate-img" src="/room.jpg" alt="" loading="lazy" onerror="this.remove()" />
       <span class="ring"></span>
       <div class="pl-mark">
         <span class="m1">L'EAU LIFT</span>
@@ -1251,7 +1329,7 @@ footer .brand .b-kor { color: rgba(255,255,255,0.45); }
       <h2 class="reveal">Where science meets<br/><strong>a quiet sense of beauty.</strong></h2>
       <p class="reveal">ロリフト医院は、医療スタッフの繊細な手と、心を込めて設計された空間から始まります。私たちは「見える美しさ」よりも「感じられる健やかさ」を大切にしています。</p>
       <p class="reveal">あなただけのためのプライベートな空間で、あなたの一日を一枚の写真のように美しく残したいと願っています。</p>
-      <div class="sig reveal">L'EAU LIFT Medical Team<small>院長 · Director</small></div>
+      <div class="sig reveal">L'EAU LIFT Medical Team<small>院長 · Director · 日本語対応</small></div>
     </div>
   </div>
 </section>
